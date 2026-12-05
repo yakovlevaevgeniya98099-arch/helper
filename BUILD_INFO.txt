@@ -1,0 +1,29 @@
+﻿ToolLens OSINT
+===============
+Version: 2.0.1
+Build date: 2026-12-05
+Catalog snapshot: 2026-12-02
+
+Contents
+--------
+- 105 verified OSINT tools, 163 knowledge-base entries, 8 playbooks, 24 legal rules
+- Catalog with search, categories, status/legal/RU filters
+- AI assistant: server endpoint -> client-side web research -> local KB fallback
+- No case workspace (removed)
+- PWA + single-file edition
+- GitHub Pages repo + Cloudflare Pages Function + Node API
+- Native iOS shell source (optional)
+
+Verified
+--------
+- app.js, engine.js, assistant-core.js, worker/function and server syntax
+- Headless Chrome at 390x844: home, catalog, assistant, playbook, tool, article, brief
+- Client AI: DuckDuckGo IA + GitHub API + Pollinations
+- Server AI: Node endpoint with GitHub sources and Pollinations synthesis
+- Offline catalog and local AI fallback
+
+Notes
+-----
+- AI requests leave the device; do not submit sensitive data.
+- Statuses and Trust Scores are a snapshot, not live monitoring.
+- Legal Shield is a risk classifier, not a legal opinion.
